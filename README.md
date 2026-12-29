@@ -1,4 +1,4 @@
-# Rusuban (留守番, "the one who watches the house")
+# howsmyPC (留守番, "the one who watches the house")
 
 See whether your home PC is on, look at its screen, and control it from your phone or another computer.
 
